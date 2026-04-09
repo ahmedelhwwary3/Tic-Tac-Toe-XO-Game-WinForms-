@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "wyRX8/JppcI=",
+  "dgSpecHash": "4A6ZinEGYVo=",
   "success": true,
-  "projectFilePath": "F:\\Tic Tac Toe XO Game\\Tic Tac Toe XO Game\\Tic Tac Toe XO Game.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "F:\\MyRepo\\Tic Tac Toe XO Game\\Tic Tac Toe XO Game.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Super-Magic\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\Super-Magic\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\Super-Magic\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\Super-Magic\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.25\\microsoft.netcore.app.host.win-x64.8.0.25.nupkg.sha512"
+  ],
   "logs": []
 }

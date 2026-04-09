@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tic Tac Toe XO Game")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+569d33d0c9bb417690a90643a9217d7ad4ebd1ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tic Tac Toe XO Game")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tic Tac Toe XO Game")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
